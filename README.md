@@ -1,3 +1,5 @@
+
+
 # Pixie-QA
 
 [![Skill](https://img.shields.io/badge/Skill-eval--driven--dev-blueviolet?style=flat&logo=anthropic&logoColor=white)](https://skills.sh/github/awesome-copilot/eval-driven-dev)
@@ -37,7 +39,7 @@ The skill guides your coding agent (Claude Code, Cursor, GitHub Copilot, etc.) t
 
 6. **Run `pixie test` and analyze** — The harness runs all entries concurrently, scores them, and the agent analyzes results: which entries failed, why, and what to fix — in the app or in the eval setup itself. Each `pixie test` result directory should be fully analyzed before the next rerun starts.
 
-The output is a working eval pipelinem and detailed analysis + action plan that you or your coding agent can implement.
+The output is a working eval pipeline and detailed analysis + action plan that you or your coding agent can implement.
 
 ## Get Started
 
